@@ -1,3 +1,2 @@
-// This file intentionally re-exports the top-level VoiceInterface component
-// so older import paths ("@/components/home/VoiceInterface") keep working.
-export { default } from "@/components/VoiceInterface";
+// Re-export the HTTP upload-based Voice Interface for simpler end-to-end setup.
+export { default } from "@/components/VoiceInterfaceHttp";
